@@ -1,4 +1,4 @@
-Welcome to the Continous-Restclient wiki!
+Welcome to the Continuous-Restclient wiki!
 
 ### Table of content
 
