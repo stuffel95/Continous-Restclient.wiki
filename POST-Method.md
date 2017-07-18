@@ -1,1 +1,3 @@
 Coming soon...
+
+[[Go back|delete method]] | [[Continue reading|head method]]
