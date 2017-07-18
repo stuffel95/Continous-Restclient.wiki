@@ -14,27 +14,27 @@ Now you have the ability to fire a so called "GET request" using this URI (unifo
 
 The response of that kind of a request might look like this:
 
-```json
+```javascript
 {
-results: [
-[
-{
-first: "Veda",
-last: "Sanford",
-email: "skybluegiraffe55@gmail.com",
-address: "7680 Sydni Crossroad",
-created: "May 4, 2016",
-balance: "$6,766.87"
-},
-{
-first: "Zola",
-last: "Towne",
-email: "Zola.Towne@orland.biz",
-address: "365 Andres Port",
-created: "July 1, 2012",
-balance: "$253.86"
-},
-]
-]
+   results: [
+      [
+         {
+            first: "Veda",
+            last: "Sanford",
+            email: "skybluegiraffe55@gmail.com",
+            address: "7680 Sydni Crossroad",
+            created: "May 4, 2016",
+            balance: "$6,766.87"
+         },
+         {
+            first: "Zola",
+            last: "Towne",
+            email: "Zola.Towne@orland.biz",
+            address: "365 Andres Port",
+            created: "July 1, 2012",
+            balance: "$253.86"
+         },
+      ]
+   ]
 }
 ```
