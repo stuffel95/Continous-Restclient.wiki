@@ -1,1 +1,3 @@
 Coming soon...
+
+[[Go back|head method]] | [[Continue reading|options method]]
