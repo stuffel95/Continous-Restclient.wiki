@@ -4,6 +4,7 @@ Welcome to the Continous-Restclient wiki!
 
 * [[Introduction|introduction]]
 * [[What is REST?|What is REST?]]
+* [[Getting Started|Getting started]]
 * [[Debug mode?|Debug mode]]
 * [[GET Method|GET Method]]
 * [[PUT Method|PUT Method]]
