@@ -38,9 +38,11 @@ The response of that kind of a request might look like this:
    ]
 }
 ```
-source[randomapi.com](https://randomapi.com/api/6de6abfedb24f889e0b5f675edc50deb)
+source [randomapi.com](https://randomapi.com/api/6de6abfedb24f889e0b5f675edc50deb)
 
 Because this is written in json it will be easiliy parsed in any language.
 I think there is no need to explain more than this. The provided links in this page will explain you a lot more than I could ever do here.
 
 So find out more about REST and have fun using it!
+
+[[Go back|introduction]] | [[Continue reading|getting started]]
