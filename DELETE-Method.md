@@ -1,1 +1,3 @@
 Coming soon...
+
+[[Go back|put method]] | [[Continue reading|post method]]
