@@ -12,3 +12,29 @@ Link to resource -> http://host:port/users
 The link provides information about the users on the example system.
 Now you have the ability to fire a so called "GET request" using this URI (uniform resource identifier) and access the information. Most restful services are using standard formats like Json, xml. They also should follow the standard defined in RFC's ([request for comments](https://www.ietf.org/rfc.html)).
 
+The response of that kind of a request might look like this:
+
+```json
+{
+results: [
+[
+{
+first: "Veda",
+last: "Sanford",
+email: "skybluegiraffe55@gmail.com",
+address: "7680 Sydni Crossroad",
+created: "May 4, 2016",
+balance: "$6,766.87"
+},
+{
+first: "Zola",
+last: "Towne",
+email: "Zola.Towne@orland.biz",
+address: "365 Andres Port",
+created: "July 1, 2012",
+balance: "$253.86"
+},
+]
+]
+}
+```
