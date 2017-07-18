@@ -24,4 +24,4 @@ There are several different methods you can use. If you need more information ab
 * [[TRACE|TRACE Method]]
 * [[OPTIONS|OPTIONS Method]]
 
-[[Continue reading| Debug mode]]
+[[Go back|What is REST?]] | [[Continue reading|Debug mode]]
