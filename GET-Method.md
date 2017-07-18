@@ -1,4 +1,4 @@
-GET is a method to collect information of a resource. Any time you fire a GET request you will get the same information as response. This method is save to use bacause you never manipulate resources in any way.
+GET is a method to request a resource. Any time you fire a GET request you will get the same information as response. This method is save to use bacause you never manipulate resources in any way.
 
 Usage:
 
