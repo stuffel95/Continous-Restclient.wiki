@@ -13,4 +13,4 @@ client.disableDebugMode();
 
 The debug messages will be printed in the debug console. To see this open the console inside your browser and enable the "verbose" log level (in Chrome) or something similar to this because you won't see something on a regular loglevel.
 
-[[Go back|
+[[Go back|getting started]] | [[Continue reading|get method]]
