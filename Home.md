@@ -3,8 +3,8 @@ Welcome to the Continous-Restclient wiki!
 ### Table of content
 
 * [[Introduction|introduction]]
-* [[What is REST?|]]
-* [[Debug mode?|]]
+* [[What is REST?|What is REST?]]
+* [[Debug mode?|Debug mode]]
 * [[GET Method|]]
 * [[PUT Method|]]
 * [[DELETE Method|]]
