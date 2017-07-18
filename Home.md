@@ -13,3 +13,5 @@ Welcome to the Continous-Restclient wiki!
 * [[HEAD Method|HEAD Method]]
 * [[TRACE Method|TRACE Method]]
 * [[OPTIONS Method|OPTIONS Method]]
+
+[[Continue reading|Introduction]]
