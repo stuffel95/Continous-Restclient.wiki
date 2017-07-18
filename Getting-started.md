@@ -16,12 +16,12 @@ client.GET(url,true,function (responseText, statusCode, statusMessage) {
 
 There are several different methods you can use. If you need more information about them visit the following wikipages:
 
-[[Get|GET Method]]
-[[PUT|PUT Method]]
-[[POST|POST Method]]
-[[DELETE|DELETE Method]]
-[[HEAD|HEAD Method]]
-[[TRACE|TRACE Method]]
-[[OPTIONS|OPTIONS Method]]
+* [[Get|GET Method]]
+* [[PUT|PUT Method]]
+* [[POST|POST Method]]
+* [[DELETE|DELETE Method]]
+* [[HEAD|HEAD Method]]
+* [[TRACE|TRACE Method]]
+* [[OPTIONS|OPTIONS Method]]
 
-[[Continue reading ->| Debug mode]]
+[[Continue reading| Debug mode]]
